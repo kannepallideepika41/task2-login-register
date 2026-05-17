@@ -26,8 +26,15 @@ function validateForm(){
 
         return false;
     }
+    document.getElementById("btnText").innerHTML = "Loading...";
+
+    setTimeout(()=>{
 
     alert("Registration Successful");
+
+    document.getElementById("btnText").innerHTML = "Register";
+
+},1500);
 
     return true;
 }
