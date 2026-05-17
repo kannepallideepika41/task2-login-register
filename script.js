@@ -70,3 +70,32 @@ function checkEmail(){
         msg.style.color = "green";
     }
 }
+document.getElementById("password").addEventListener("keyup",checkStrength);
+
+function checkStrength(){
+
+    let password = document.getElementById("password").value;
+
+    let strength = document.getElementById("strengthMsg");
+
+    if(password.length < 6){
+
+        strength.innerHTML = "Weak Password";
+
+        strength.style.color = "red";
+    }
+
+    else if(password.length < 10){
+
+        strength.innerHTML = "Medium Password";
+
+        strength.style.color = "orange";
+    }
+
+    else{
+
+        strength.innerHTML = "Strong Password";
+
+        strength.style.color = "green";
+    }
+}
