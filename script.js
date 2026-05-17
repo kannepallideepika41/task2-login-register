@@ -46,3 +46,27 @@ function togglePassword(){
         password.type = "password";
     }
 }
+document.getElementById("email").addEventListener("keyup",checkEmail);
+
+function checkEmail(){
+
+    let email = document.getElementById("email").value;
+
+    let msg = document.getElementById("emailMsg");
+
+    msg.style.fontWeight = "bold";
+
+    if(email === "test@gmail.com"){
+
+        msg.innerHTML = "Email already exists";
+
+        msg.style.color = "red";
+    }
+
+    else{
+
+        msg.innerHTML = "Email available";
+
+        msg.style.color = "green";
+    }
+}
