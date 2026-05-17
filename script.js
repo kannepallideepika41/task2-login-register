@@ -1,8 +1,17 @@
 function validateForm(){
 
+    let email = document.getElementById("email").value;
+
     let password = document.getElementById("password").value;
 
     let confirmPassword = document.getElementById("confirmPassword").value;
+
+    if(!email.includes("@")){
+
+        alert("Enter valid email");
+
+        return false;
+    }
 
     if(password.length < 6){
 
