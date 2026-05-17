@@ -99,3 +99,7 @@ function checkStrength(){
         strength.style.color = "green";
     }
 }
+function toggleMode(){
+
+    document.body.classList.toggle("dark");
+}

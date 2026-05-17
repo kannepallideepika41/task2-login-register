@@ -69,3 +69,16 @@ button:hover{
     border-radius:10px;
     padding:12px;
 }
+.dark{
+    background:#111;
+    color:white;
+}
+
+.dark .form-box{
+    background:rgba(0,0,0,0.4);
+    color:white;
+}
+
+.social-login{
+    margin-top:20px;
+}
