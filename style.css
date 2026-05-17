@@ -1,19 +1,31 @@
 body{
+    font-family:Arial, sans-serif;
+    overflow-x:hidden;
+}
+
+.left-side{
     background:linear-gradient(to right,#4facfe,#00f2fe);
-    height:100vh;
+    color:white;
     display:flex;
+    flex-direction:column;
     justify-content:center;
     align-items:center;
-    font-family:Arial;
+    text-align:center;
+    padding:40px;
+}
+
+.left-side h1{
+    font-size:50px;
+    margin-bottom:20px;
 }
 
 .form-box{
+    width:100%;
+    max-width:450px;
     background:white;
     padding:40px;
     border-radius:15px;
     box-shadow:0 5px 20px rgba(0,0,0,0.2);
-}
-.form-box{
     animation:fadeIn 1s ease;
 }
 
@@ -35,5 +47,20 @@ button:hover{
     to{
         opacity:1;
         transform:translateY(0);
+    }
+}
+
+@media(max-width:768px){
+
+    .left-side{
+        height:250px;
+    }
+
+    .left-side h1{
+        font-size:35px;
+    }
+
+    .form-box{
+        margin:20px;
     }
 }
